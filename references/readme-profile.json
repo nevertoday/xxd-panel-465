@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 465｜Cobalt Elevation: keeps the photograph and redraws its subject and space as a small eye-level frontal elevation in one vivid cobalt blue on a warm pale ground. Equal-weight lines set straight strokes against free scribble, with flat fills and stippled diagonal shadows; depth comes only from line density and solid blocks, and people shrink to staffage. A ground line centres the subject, the upper-left title balanced by the slanting shadow, held as one small cluster inside even margins. One shopfront label above names an object or place from the photo, with tiny English above and below; any language, simplified Chinese when Chinese is used, and no reflective sayings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-465 or asks for a cobalt line elevation, stippled shadow or shop-sign sketch from a photo.",
+  "short_description": "钴蓝立面：把照片收成平视正立面小景，用一种鲜亮钴蓝清线画在暖浅底上",
+  "zh-CN": {
+    "name": "钴蓝立面",
+    "tagline": "把照片收成平视的正立面小景，只用一种鲜亮钴蓝清线。",
+    "look": "上半留着原照片，现场的光色和样子都在，不往这里加字。下半把主体和空间收成平视的正立面小景，人物缩成点景，用等粗单线把尺规直线和自由涂鸦线对着画，再加实块平涂和点描斜投影，层次只靠线的疏密和实块显出来；颜色只用一种高纯鲜亮的钴蓝，衬在高调的暖灰白浅底上，明暗差得很开，看着清爽、明快、松弛。水平地平线托着居中的主体，左上的标题和右侧斜投影对角配重，图和字收成一小簇，只占下半中央的一小块，四周留出匀齐页边，不碰画边，空白处不加装饰。主体上方一枚题签，标题取照片里的具体物件或地点，上下各配一行极小的英文，像店招上的字，文字不限语种，用到中文时一律写简体，不写感悟。",
+    "traits": [
+      "鲜亮钴蓝等粗单线",
+      "平视正立面小景",
+      "尺规直线对涂鸦线",
+      "点描斜投影",
+      "店招式题签"
+    ],
+    "good": [
+      "立面清楚的物件和小建筑：一把椅子、一扇窗、一栋公寓、一辆自行车",
+      "能收成一小景的植物、食物和动物：窗台盆栽、一盘点心、门口的猫",
+      "有清楚地平线的街景、公园或海边，人物可以缩成点景"
+    ],
+    "poor": [
+      "要画大人脸或把人物当成主体放大的需求，人物只缩成点景",
+      "挤满招牌、印刷字或人群的照片，空白处不加装饰，字只留一枚题签",
+      "想要多种颜色、画成写实照片、铺满画面或写一句感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Cobalt Elevation",
+    "tagline": "Redraws the photo as a small eye-level elevation in one vivid cobalt line on a warm pale ground.",
+    "look": "The upper half keeps the photograph, with the place, light and colour as they were, and no words added there. The lower half gathers the subject and the space into a small frontal elevation at eye level, people shrunk to tiny figures, drawn in uniform-weight monoline that sets ruler-straight lines against free scribble, plus solid flat fills and stippled diagonal shadows, so depth shows only through line density and solid blocks; the only colour is one saturated, vivid cobalt blue on a high-key warm light-grey white ground, with strong value contrast and a fresh, bright, relaxed feeling. A horizontal ground line holds the centred subject, the title at upper left balanced diagonally by the slanting shadow on the right, and image and lettering gather into one small cluster that takes only a small central part of the lower half, with even margins so nothing touches the edge and nothing decorative sits in the empty field. Above the subject is one title label, its title taken from a specific object or place in the photo, with a line of tiny English words above and below, like the lettering on a shopfront sign; text may be in any language, Chinese is in simplified characters when it is used, and there is no reflective saying.",
+    "traits": [
+      "Vivid cobalt monoline",
+      "Eye-level frontal elevation",
+      "Straight lines against scribble",
+      "Stippled diagonal shadow",
+      "Shopfront title label"
+    ],
+    "good": [
+      "A clear frontal object or small building: a chair, a window, an apartment, a bicycle",
+      "A plant, a meal or an animal that can become a small scene: a plant on a sill, a plate of pastry, a cat at a door",
+      "A street, a park or a shore with a clear ground line, where people can shrink to tiny figures"
+    ],
+    "poor": [
+      "A request for a large face or a person drawn big, since people shrink to tiny figures",
+      "A photo full of shop signs, printed words or a crowd, since the empty field stays bare and only one title label remains",
+      "A request for several colours, a photographic drawing, a design that fills the page, or a reflective saying"
+    ]
+  },
+  "ja": {
+    "name": "コバルト立面",
+    "tagline": "写真を目線の正面小景にまとめ、鮮やかなコバルトブルーの均一な線だけで描きます。",
+    "look": "上半分は元の写真のまま、現場の光と色と様子を残し、ここに文字は足さない。下半分は主体と空間を目線の正面立面の小景にまとめ、人は点景まで縮め、太さの揃った一本線で定規の直線と自由な落書き線を対置し、平塗りの色面と点描の斜め投影を加え、奥行きは線の疎密と塗りの塊だけで出し、色は彩度の高い鮮やかなコバルトブルーだけをハイキーの暖かな灰白の地に置いて明度差を大きく取り、清々しく明るくゆるやかに見せる。水平の地平線が中央の主体を支え、左上の題と右の斜め投影が対角で釣り合い、図と字は小さな一塊にまとめて下半分の中央のごく一部だけを占め、周囲に揃った余白を残して端に触れず、空白に装飾は足さない。主体の上の題箋は、題を写真のなかの具体的な物か場所から取り、上下にごく小さい英語を店先の看板のように添え、言語は問わず、中国語を使うときは簡体字にし、感想の文句は書かない。",
+    "traits": [
+      "鮮やかなコバルトの等粗線",
+      "目線の正面立面の小景",
+      "定規の直線と落書き線",
+      "点描の斜め投影",
+      "店先看板のような題箋"
+    ],
+    "good": [
+      "立面の読める物と小さな建物：椅子、窓、アパート、自転車",
+      "小さな景色にまとまる植物、食べ物、動物：窓辺の鉢、皿の菓子、戸口の猫",
+      "地平線の見える街、公園、海辺。人は点景に縮めてよい"
+    ],
+    "poor": [
+      "大きな顔や、人物を主体として大きく描きたい場合。人は点景にしかならない",
+      "看板、印刷された文字、人混みで埋まった写真。空白に装飾は足さず、題簽は一つだけ",
+      "多色、写実の絵、画面いっぱい、感想の一文を足したい場合"
+    ]
+  },
+  "ko": {
+    "name": "코발트 입면",
+    "tagline": "사진을 눈높이 정면 소경으로 모아 선명한 코발트 선으로만 그립니다.",
+    "look": "위쪽은 원래 사진으로, 현장의 빛과 색과 모습이 남고 여기에는 글자를 더하지 않는다. 아래쪽은 주체와 공간을 눈높이의 정면 입면 소경으로 모으고 사람은 점경으로 줄이며, 굵기가 같은 단선으로 자의 직선과 자유로운 낙서 선을 마주 놓고 면을 평칠하고 점묘의 빗그림자를 더해 깊이감은 선의 성김과 칠한 덩어리로만 드러내며, 색은 채도 높은 선명한 코발트블루만 하이키의 따뜻한 회백색 얕은 바닥에 두어 명도 차이가 크고 맑고 밝고 느슨해 보인다. 수평 지평선이 가운데 주체를 받치고, 왼쪽 위의 제목과 오른쪽 빗그림자가 대각으로 균형을 이루며, 그림과 글자는 작은 한 덩어리로 모여 아래쪽 한가운데의 작은 부분만 차지하고, 둘레에 고른 여백을 두어 가장자리에 닿지 않으며 빈곳에는 장식을 넣지 않는다. 주체 위에는 제목을 사진 속 구체적인 물건이나 장소에서 따 붙이고, 위아래에 아주 작은 영어를 가게 간판의 글자처럼 두며, 언어는 가리지 않고 중국어를 쓸 때는 간체로 쓰며 감상은 적지 않는다.",
+    "traits": [
+      "선명한 코발트 단선",
+      "눈높이 정면 입면 소경",
+      "자 직선과 낙서 선",
+      "점묘 빗그림자",
+      "가게 간판형 제목"
+    ],
+    "good": [
+      "입면이 분명한 물건과 작은 건물: 의자, 창, 아파트, 자전거",
+      "작은 풍경으로 모을 수 있는 식물, 음식, 동물: 창턱 화분, 접시 위 과자, 문간의 고양이",
+      "지평선이 분명한 거리, 공원, 바닷가. 사람은 점경으로 줄여도 된다"
+    ],
+    "poor": [
+      "큰 얼굴이나 인물을 주체로 크게 그리고 싶은 경우. 사람은 점경으로만 줄어든다",
+      "간판, 인쇄된 글자, 사람들로 가득 찬 사진. 빈곳에는 장식을 넣지 않고 제목은 하나만 남는다",
+      "여러 색, 사실적인 그림, 화면을 가득 채우기, 감상 한 줄을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "واجهة الكوبالت",
+    "tagline": "يحوّل الصورة إلى مشهد واجهة صغير بمستوى النظر، بخط كوبالت زاهٍ واحد على أرضية فاتحة دافئة.",
+    "look": "يبقى النصف العلوي الصورة الأصلية، بضوء المكان ولونه وهيئته، ومن دون كلمات تُضاف إليه. يجمع النصف السفلي الموضوع والفراغ في مشهد واجهة أمامي صغير بمستوى النظر، ويُصغَّر الناس إلى شخوص صغيرة، بخط واحد متساوي الثقل يقابل بين المستقيم المرسوم بالمسطرة والخط الحر الشبيه بالخربشة، مع مساحات مصمتة ممسوحة وظلال مائلة منقطة، فلا يظهر العمق إلا من كثافة الخط والكتل المصمتة؛ واللون كوبالت واحد عالي النقاء والزهاء على أرضية فاتحة دافئة مائلة إلى الرمادي الأبيض ومرتفعة الإضاءة، بتباين قوي في القيمة، فيبدو المشهد منعشًا ومشرقًا ومسترخيًا. يحمل خط الأرض الأفقي الموضوع في الوسط، ويوازن العنوان في أعلى اليسار الظلَّ المائل على اليمين قطريًا، وتجتمع الصورة والكتابة في عنقود صغير لا يشغل إلا بقعة وسطى صغيرة من النصف السفلي، بهوامش متساوية واضحة فلا يلمس شيء الحافة، ولا يُضاف زخرف إلى الفراغ. فوق الموضوع بطاقة عنوان، عنوانها مأخوذ من شيء أو مكان محدد في الصورة، وفوقها وتحتها سطر إنجليزي دقيق كحروف لافتة محل؛ واللغة غير مقيدة، وإذا استُعملت الصينية فبأحرف مبسطة، ومن دون عبارة تأملية.",
+    "traits": [
+      "خط كوبالت زاهٍ متساوٍ",
+      "مشهد واجهة بمستوى النظر",
+      "مستقيم المسطرة مقابل الخربشة",
+      "ظل مائل منقط",
+      "بطاقة بعنوان واجهة محل"
+    ],
+    "good": [
+      "شيء أو مبنى صغير واضح الواجهة: كرسي، نافذة، عمارة، دراجة",
+      "نبات أو طعام أو حيوان يُجمع في مشهد صغير: نبتة على حافة نافذة، صحن حلويات، قطة عند الباب",
+      "شارع أو حديقة أو شاطئ بخط أرض واضح، والناس فيه شخوص صغيرة"
+    ],
+    "poor": [
+      "طلب وجه كبير أو شخص مكبَّر، فالناس يُصغَّرون إلى شخوص صغيرة",
+      "صورة ممتلئة باللافتات أو الكتابة المطبوعة أو الزحام، إذ يبقى الفراغ خاليًا ولا تبقى إلا بطاقة عنوان",
+      "طلب ألوان عدة، أو رسم واقعي، أو ملء الصفحة، أو عبارة تأملية"
+    ]
+  }
+}

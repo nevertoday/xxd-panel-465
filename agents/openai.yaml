@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 465"
+  short_description: "钴蓝立面：把照片收成平视正立面小景，用一种鲜亮钴蓝清线画在暖浅底上"
+  default_prompt: "Use $xxd-panel-465 to turn my photo into Cobalt Elevation artwork."
